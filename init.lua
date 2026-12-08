@@ -39,4 +39,6 @@ require("config.prettier")
 
 require("config.commands")
 
+vim.cmd[[colorscheme tokyonight-day]]
+
 vim.g.rustfmt_autosave = 1

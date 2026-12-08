@@ -44,6 +44,13 @@ require("lazy").setup({
 			},
 		},
 	},
+	{
+		"folke/tokyonight.nvim",
+		commit = '545d72cde6400835d895160ecb5853874fd5156d',
+		lazy = false,
+		priority = 1000,
+		opts = {},
+	},
   },
   -- Configure any other settings here. See the documentation for more details.
   -- colorscheme that will be used when installing plugins.
